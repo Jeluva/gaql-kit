@@ -1,0 +1,5 @@
+[{"results": [
+ {"campaign": {"name": "Brand", "id": "111"}, "metrics": {"impressions": "12000", "clicks": "840", "costMicros": "420500000", "conversions": 42.0}},
+ {"campaign": {"name": "Yachts Miami", "id": "222"}, "metrics": {"impressions": "30500", "clicks": "610", "costMicros": "980250000", "conversions": 0}},
+ {"campaign": {"name": "Charter Caribe", "id": "333"}, "metrics": {"impressions": "8000", "clicks": "95", "costMicros": "150000000", "conversions": 5.5}}
+]}]
